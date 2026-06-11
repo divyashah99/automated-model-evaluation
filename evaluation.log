@@ -1,0 +1,25 @@
+2026-06-10 19:14:02,151 | INFO | Loading dataset (Iris)
+2026-06-10 19:14:02,154 | INFO | Dataset shape: X=(150, 4), y=(150,), classes=['setosa', 'versicolor', 'virginica']
+2026-06-10 19:14:02,154 | INFO | Splitting train/test (test_size=0.20, stratified)
+2026-06-10 19:14:02,154 | INFO | Train size=120, Test size=30
+2026-06-10 19:14:02,154 | INFO | Running 5-fold stratified cross-validation on training set
+2026-06-10 19:14:03,203 | INFO | CV fold accuracies: [0.9583, 1.0, 0.9583, 0.9167, 0.9167]
+2026-06-10 19:14:03,203 | INFO | CV mean accuracy: 0.9500 (+/- 0.0312)
+2026-06-10 19:14:03,203 | INFO | Fitting model on full training set
+2026-06-10 19:14:03,390 | INFO | Evaluating on held-out test set
+2026-06-10 19:14:03,407 | INFO | Test accuracy: 0.9000
+2026-06-10 19:14:03,407 | INFO | Test precision_macro: 0.9024
+2026-06-10 19:14:03,407 | INFO | Test recall_macro: 0.9000
+2026-06-10 19:14:03,407 | INFO | Test f1_macro: 0.8997
+2026-06-10 19:14:03,407 | INFO | 
+Per-class classification report:
+              precision    recall  f1-score   support
+
+      setosa     1.0000    1.0000    1.0000        10
+  versicolor     0.8182    0.9000    0.8571        10
+   virginica     0.8889    0.8000    0.8421        10
+
+    accuracy                         0.9000        30
+   macro avg     0.9024    0.9000    0.8997        30
+weighted avg     0.9024    0.9000    0.8997        30
+

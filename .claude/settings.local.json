@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python evaluate_model.py)",
+      "Bash(python -m pip install scikit-learn numpy)",
+      "Bash(jupyter nbconvert *)"
+    ]
+  }
+}
